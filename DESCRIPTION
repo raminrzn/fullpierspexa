@@ -1,0 +1,19 @@
+Package: fullpierspexa
+Title: fullPIERS Pre-eclampsia Adverse Maternal Outcome Risk - ModelsCloud Service
+Version: 0.1.0
+Authors@R: c(
+    person("Ramin", "Rezaeianzadeh", email = "raminrzn@student.ubc.ca",
+           role = c("aut", "cre")))
+Description: The original fullPIERS model (von Dadelszen et al., Lancet 2011
+    <doi:10.1016/S0140-6736(10)61351-7>): probability of a combined adverse
+    maternal outcome within 48 hours of admission with pre-eclampsia, as in the
+    authors' online calculator.
+License: GPL-3
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends: R (>= 4.0.0)
+Imports: jsonlite, utils
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+URL: https://github.com/raminrzn/fullpierspexa

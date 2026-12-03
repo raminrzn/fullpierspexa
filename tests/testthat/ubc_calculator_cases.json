@@ -1,0 +1,595 @@
+{
+ "source": "UBC PRE-EMPT fullPIERS calculator, https://pre-empt.obgyn.ubc.ca/home-page/past-projects/fullpiers/ (script last modified 2022-06-24), run in a browser on 3 December 2026. calculator_percent is the displayed probability of adverse maternal outcomes (%), 1 decimal. Other base values for the out-of-range checks: 33+0 weeks, no chest pain, SpO2 97, platelets 150, creatinine 60 umol/L, AST 25.",
+ "cases": [
+  {
+   "ga_weeks": 34,
+   "ga_days": 0,
+   "chest_pain": "no",
+   "spo2": 97,
+   "platelets": 200,
+   "creatinine": 70,
+   "creatinine_unit": "umol/L",
+   "ast": 30,
+   "calculator_percent": "1.2",
+   "why": "typical"
+  },
+  {
+   "ga_weeks": 30,
+   "ga_days": 3,
+   "chest_pain": "yes",
+   "spo2": 94,
+   "platelets": 90,
+   "creatinine": 110,
+   "creatinine_unit": "umol/L",
+   "ast": 250,
+   "calculator_percent": "44.9",
+   "why": "high risk"
+  },
+  {
+   "ga_weeks": 36,
+   "ga_days": 6,
+   "chest_pain": "no",
+   "spo2": 99,
+   "platelets": 250,
+   "creatinine": 55,
+   "creatinine_unit": "umol/L",
+   "ast": 20,
+   "calculator_percent": "0.1",
+   "why": "low risk"
+  },
+  {
+   "ga_weeks": 28,
+   "ga_days": 2,
+   "chest_pain": "yes",
+   "spo2": 88,
+   "platelets": 60,
+   "creatinine": 150,
+   "creatinine_unit": "umol/L",
+   "ast": 600,
+   "calculator_percent": "88.5",
+   "why": "very high risk"
+  },
+  {
+   "ga_weeks": 20,
+   "ga_days": 0,
+   "chest_pain": "no",
+   "spo2": 97,
+   "platelets": 150,
+   "creatinine": 60,
+   "creatinine_unit": "umol/L",
+   "ast": 25,
+   "calculator_percent": "4.3",
+   "why": "GA lower limit 20+0"
+  },
+  {
+   "ga_weeks": 43,
+   "ga_days": 6,
+   "chest_pain": "no",
+   "spo2": 97,
+   "platelets": 150,
+   "creatinine": 60,
+   "creatinine_unit": "umol/L",
+   "ast": 25,
+   "calculator_percent": "1.2",
+   "why": "GA upper limit 43+6"
+  },
+  {
+   "ga_weeks": 33,
+   "ga_days": 0,
+   "chest_pain": "no",
+   "spo2": 70,
+   "platelets": 150,
+   "creatinine": 60,
+   "creatinine_unit": "umol/L",
+   "ast": 25,
+   "calculator_percent": "99.9",
+   "why": "SpO2 lower limit 70"
+  },
+  {
+   "ga_weeks": 33,
+   "ga_days": 0,
+   "chest_pain": "no",
+   "spo2": 100,
+   "platelets": 150,
+   "creatinine": 60,
+   "creatinine_unit": "umol/L",
+   "ast": 25,
+   "calculator_percent": "0.7",
+   "why": "SpO2 upper limit 100"
+  },
+  {
+   "ga_weeks": 33,
+   "ga_days": 0,
+   "chest_pain": "no",
+   "spo2": 97,
+   "platelets": 1,
+   "creatinine": 60,
+   "creatinine_unit": "umol/L",
+   "ast": 25,
+   "calculator_percent": "37.5",
+   "why": "platelets lower limit 1"
+  },
+  {
+   "ga_weeks": 33,
+   "ga_days": 0,
+   "chest_pain": "no",
+   "spo2": 97,
+   "platelets": 700,
+   "creatinine": 60,
+   "creatinine_unit": "umol/L",
+   "ast": 25,
+   "calculator_percent": "34.2",
+   "why": "platelets upper limit 700"
+  },
+  {
+   "ga_weeks": 33,
+   "ga_days": 0,
+   "chest_pain": "no",
+   "spo2": 97,
+   "platelets": 150,
+   "creatinine": 1,
+   "creatinine_unit": "umol/L",
+   "ast": 25,
+   "calculator_percent": "1.2",
+   "why": "creatinine lower limit 1"
+  },
+  {
+   "ga_weeks": 33,
+   "ga_days": 0,
+   "chest_pain": "no",
+   "spo2": 97,
+   "platelets": 150,
+   "creatinine": 300,
+   "creatinine_unit": "umol/L",
+   "ast": 25,
+   "calculator_percent": "20.8",
+   "why": "creatinine upper limit 300"
+  },
+  {
+   "ga_weeks": 33,
+   "ga_days": 0,
+   "chest_pain": "no",
+   "spo2": 97,
+   "platelets": 150,
+   "creatinine": 60,
+   "creatinine_unit": "umol/L",
+   "ast": 0,
+   "calculator_percent": "2.2",
+   "why": "AST lower limit 0"
+  },
+  {
+   "ga_weeks": 33,
+   "ga_days": 0,
+   "chest_pain": "no",
+   "spo2": 97,
+   "platelets": 150,
+   "creatinine": 60,
+   "creatinine_unit": "umol/L",
+   "ast": 2000,
+   "calculator_percent": "0.0",
+   "why": "AST upper limit 2000"
+  },
+  {
+   "ga_weeks": 32,
+   "ga_days": 4,
+   "chest_pain": "yes",
+   "spo2": 97,
+   "platelets": 40,
+   "creatinine": 300,
+   "creatinine_unit": "umol/L",
+   "ast": 2000,
+   "calculator_percent": "10.0",
+   "why": "extreme combination"
+  },
+  {
+   "ga_weeks": 35,
+   "ga_days": 1,
+   "chest_pain": "no",
+   "spo2": 96.5,
+   "platelets": 180.5,
+   "creatinine": 72.3,
+   "creatinine_unit": "umol/L",
+   "ast": 45.7,
+   "calculator_percent": "1.8",
+   "why": "decimal inputs"
+  },
+  {
+   "ga_weeks": 32,
+   "ga_days": 4,
+   "chest_pain": "yes",
+   "spo2": 93,
+   "platelets": 150,
+   "creatinine": 48,
+   "creatinine_unit": "umol/L",
+   "ast": 417,
+   "calculator_percent": "13.7",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 30,
+   "ga_days": 4,
+   "chest_pain": "no",
+   "spo2": 100,
+   "platelets": 236,
+   "creatinine": 155,
+   "creatinine_unit": "umol/L",
+   "ast": 57,
+   "calculator_percent": "2.2",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 36,
+   "ga_days": 6,
+   "chest_pain": "yes",
+   "spo2": 100,
+   "platelets": 66,
+   "creatinine": 174,
+   "creatinine_unit": "umol/L",
+   "ast": 374,
+   "calculator_percent": "20.1",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 31,
+   "ga_days": 5,
+   "chest_pain": "yes",
+   "spo2": 98,
+   "platelets": 359,
+   "creatinine": 44,
+   "creatinine_unit": "umol/L",
+   "ast": 237,
+   "calculator_percent": "0.0",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 40,
+   "ga_days": 0,
+   "chest_pain": "no",
+   "spo2": 98,
+   "platelets": 46,
+   "creatinine": 137,
+   "creatinine_unit": "umol/L",
+   "ast": 186,
+   "calculator_percent": "8.4",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 39,
+   "ga_days": 4,
+   "chest_pain": "no",
+   "spo2": 85,
+   "platelets": 80,
+   "creatinine": 122,
+   "creatinine_unit": "umol/L",
+   "ast": 212,
+   "calculator_percent": "47.0",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 36,
+   "ga_days": 6,
+   "chest_pain": "yes",
+   "spo2": 97,
+   "platelets": 36,
+   "creatinine": 85,
+   "creatinine_unit": "umol/L",
+   "ast": 207,
+   "calculator_percent": "59.2",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 39,
+   "ga_days": 2,
+   "chest_pain": "yes",
+   "spo2": 93,
+   "platelets": 396,
+   "creatinine": 183,
+   "creatinine_unit": "umol/L",
+   "ast": 89,
+   "calculator_percent": "99.9",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 38,
+   "ga_days": 6,
+   "chest_pain": "yes",
+   "spo2": 99,
+   "platelets": 327,
+   "creatinine": 93,
+   "creatinine_unit": "umol/L",
+   "ast": 320,
+   "calculator_percent": "0.0",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 28,
+   "ga_days": 1,
+   "chest_pain": "no",
+   "spo2": 85,
+   "platelets": 133,
+   "creatinine": 46,
+   "creatinine_unit": "umol/L",
+   "ast": 455,
+   "calculator_percent": "60.8",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 26,
+   "ga_days": 6,
+   "chest_pain": "yes",
+   "spo2": 95,
+   "platelets": 344,
+   "creatinine": 162,
+   "creatinine_unit": "umol/L",
+   "ast": 272,
+   "calculator_percent": "54.5",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 32,
+   "ga_days": 1,
+   "chest_pain": "no",
+   "spo2": 97,
+   "platelets": 318,
+   "creatinine": 38,
+   "creatinine_unit": "umol/L",
+   "ast": 189,
+   "calculator_percent": "0.0",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 35,
+   "ga_days": 6,
+   "chest_pain": "yes",
+   "spo2": 90,
+   "platelets": 330,
+   "creatinine": 129,
+   "creatinine_unit": "umol/L",
+   "ast": 218,
+   "calculator_percent": "93.7",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 24,
+   "ga_days": 4,
+   "chest_pain": "no",
+   "spo2": 95,
+   "platelets": 330,
+   "creatinine": 35,
+   "creatinine_unit": "umol/L",
+   "ast": 184,
+   "calculator_percent": "0.1",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 35,
+   "ga_days": 2,
+   "chest_pain": "yes",
+   "spo2": 99,
+   "platelets": 331,
+   "creatinine": 65,
+   "creatinine_unit": "umol/L",
+   "ast": 485,
+   "calculator_percent": "0.0",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 29,
+   "ga_days": 2,
+   "chest_pain": "yes",
+   "spo2": 97,
+   "platelets": 21,
+   "creatinine": 37,
+   "creatinine_unit": "umol/L",
+   "ast": 117,
+   "calculator_percent": "83.6",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 38,
+   "ga_days": 0,
+   "chest_pain": "no",
+   "spo2": 93,
+   "platelets": 169,
+   "creatinine": 108,
+   "creatinine_unit": "umol/L",
+   "ast": 95,
+   "calculator_percent": "11.2",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 32,
+   "ga_days": 3,
+   "chest_pain": "yes",
+   "spo2": 90,
+   "platelets": 350,
+   "creatinine": 168,
+   "creatinine_unit": "umol/L",
+   "ast": 261,
+   "calculator_percent": "99.3",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 30,
+   "ga_days": 0,
+   "chest_pain": "yes",
+   "spo2": 99,
+   "platelets": 369,
+   "creatinine": 159,
+   "creatinine_unit": "umol/L",
+   "ast": 126,
+   "calculator_percent": "24.1",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 35,
+   "ga_days": 1,
+   "chest_pain": "no",
+   "spo2": 100,
+   "platelets": 345,
+   "creatinine": 87,
+   "creatinine_unit": "umol/L",
+   "ast": 122,
+   "calculator_percent": "0.0",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 36,
+   "ga_days": 2,
+   "chest_pain": "no",
+   "spo2": 99,
+   "platelets": 244,
+   "creatinine": 189,
+   "creatinine_unit": "umol/L",
+   "ast": 163,
+   "calculator_percent": "4.3",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 37,
+   "ga_days": 5,
+   "chest_pain": "no",
+   "spo2": 100,
+   "platelets": 161,
+   "creatinine": 102,
+   "creatinine_unit": "umol/L",
+   "ast": 173,
+   "calculator_percent": "0.6",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 34,
+   "ga_days": 1,
+   "chest_pain": "no",
+   "spo2": 97,
+   "platelets": 149,
+   "creatinine": 197,
+   "creatinine_unit": "umol/L",
+   "ast": 134,
+   "calculator_percent": "7.1",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 36,
+   "ga_days": 3,
+   "chest_pain": "no",
+   "spo2": 97,
+   "platelets": 69,
+   "creatinine": 56,
+   "creatinine_unit": "umol/L",
+   "ast": 196,
+   "calculator_percent": "16.8",
+   "why": "random"
+  },
+  {
+   "ga_weeks": 34,
+   "ga_days": 0,
+   "chest_pain": "no",
+   "spo2": 97,
+   "platelets": 200,
+   "creatinine": 0.8,
+   "creatinine_unit": "mg/dL",
+   "ast": 30,
+   "calculator_percent": "1.3",
+   "why": "mg/dL typical"
+  },
+  {
+   "ga_weeks": 30,
+   "ga_days": 3,
+   "chest_pain": "yes",
+   "spo2": 94,
+   "platelets": 90,
+   "creatinine": 1.25,
+   "creatinine_unit": "mg/dL",
+   "ast": 250,
+   "calculator_percent": "44.8",
+   "why": "mg/dL high risk"
+  },
+  {
+   "ga_weeks": 33,
+   "ga_days": 0,
+   "chest_pain": "no",
+   "spo2": 97,
+   "platelets": 150,
+   "creatinine": 0,
+   "creatinine_unit": "mg/dL",
+   "ast": 25,
+   "calculator_percent": "1.2",
+   "why": "mg/dL lower limit 0"
+  },
+  {
+   "ga_weeks": 33,
+   "ga_days": 0,
+   "chest_pain": "no",
+   "spo2": 97,
+   "platelets": 150,
+   "creatinine": 3.5,
+   "creatinine_unit": "mg/dL",
+   "ast": 25,
+   "calculator_percent": "22.5",
+   "why": "mg/dL upper limit 3.5"
+  },
+  {
+   "ga_weeks": 29,
+   "ga_days": 5,
+   "chest_pain": "yes",
+   "spo2": 92,
+   "platelets": 75,
+   "creatinine": 2.1,
+   "creatinine_unit": "mg/dL",
+   "ast": 400,
+   "calculator_percent": "56.7",
+   "why": "mg/dL random"
+  }
+ ],
+ "out_of_range_rejected_by_calculator": [
+  {
+   "input": "ga_weeks 19 (+6 days)",
+   "rejected": true
+  },
+  {
+   "input": "ga_weeks 44",
+   "rejected": true
+  },
+  {
+   "input": "ga_days 7",
+   "rejected": true
+  },
+  {
+   "input": "spo2 69",
+   "rejected": true
+  },
+  {
+   "input": "spo2 100.5",
+   "rejected": true
+  },
+  {
+   "input": "platelets 0.5",
+   "rejected": true
+  },
+  {
+   "input": "platelets 701",
+   "rejected": true
+  },
+  {
+   "input": "creatinine 0.5 umol/L",
+   "rejected": true
+  },
+  {
+   "input": "creatinine 301 umol/L",
+   "rejected": true
+  },
+  {
+   "input": "ast -1",
+   "rejected": true
+  },
+  {
+   "input": "ast 2001",
+   "rejected": true
+  },
+  {
+   "input": "creatinine 3.6 mg/dL",
+   "rejected": true
+  }
+ ]
+}
